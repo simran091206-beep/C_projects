@@ -15,6 +15,7 @@ c-projects/
 └── hard-projects/
     ├── Dynamic_Contact_and_Student_Database.c
     └── Dynamic_Matrix_Calculator.c
+```
 
 ## Projects Overview
 
